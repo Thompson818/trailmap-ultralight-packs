@@ -1,5 +1,15 @@
-﻿{
+{
   "schemaVersion": 1,
-  "packs": []
+  "packs": [
+    {
+      "regionID": "washington-ultralight",
+      "name": "Washington Ultralight",
+      "revision": "washington-ultralight-recovery.local1",
+      "generationDate": "2026-12-31T07:36:03Z",
+      "packKind": "ultralight",
+      "bytes": 374958335,
+      "sha256": "8b29c6a43819db56f8c6ff73bde05d9a92212e56a52bf50aa5f921e1ab18f321",
+      "downloadURL": "https://github.com/Thompson818/trailmap-ultralight-packs/releases/download/washington-ultralight-recovery.local1/washington-ultralight.trailmappack"
+    }
+  ]
 }
-
