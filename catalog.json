@@ -10,6 +10,16 @@
       "bytes": 374958335,
       "sha256": "8b29c6a43819db56f8c6ff73bde05d9a92212e56a52bf50aa5f921e1ab18f321",
       "downloadURL": "https://github.com/Thompson818/trailmap-ultralight-packs/releases/download/washington-ultralight-recovery.local1/washington-ultralight.trailmappack"
+    },
+    {
+      "regionID": "washington-ultralight-no-terrain",
+      "name": "Washington Ultralight (No Terrain)",
+      "revision": "washington-ultralight-no-terrain-ab.v1",
+      "generationDate": "2026-12-31T07:36:03Z",
+      "packKind": "ultralight",
+      "bytes": 215034298,
+      "sha256": "838c7cdfdff5aa76a3dd6b75926d33f01d098014254454ba033686329ddd8f90",
+      "downloadURL": "https://github.com/Thompson818/trailmap-ultralight-packs/releases/download/washington-ultralight-no-terrain-ab.v1/washington-ultralight-no-terrain.trailmappack"
     }
   ]
 }
